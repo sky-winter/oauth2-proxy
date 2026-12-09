@@ -22,7 +22,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/gauss_pc.jpg)
+        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/gauss_pc.png)
           no-repeat center/cover;
         padding: 0 80px;
       }
@@ -35,20 +35,41 @@
       }
 
       .wrap .button {
-        padding: 12px 32px;
+        width: 282px;
+        height: 40px;
+        padding: 0;
         font-size: 16px;
         line-height: 24px;
-        border: 0 none;
-        background: #9a58ee;
-        border-radius: 26px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 0.5px solid transparent;
+        border-radius: 100px;
         text-align: center;
         color: #fff;
         font-weight: bold;
         cursor: pointer;
+        background:
+          linear-gradient(94.76deg, #682dce 0%, #9873f0 100%) padding-box,
+          linear-gradient(
+              90.11deg,
+              #fff 0%,
+              rgba(255, 255, 255, 0) 89%,
+              #fff 100%
+            )
+            border-box;
       }
 
       .wrap .button:hover {
-        background: #6124c6;
+        background:
+          linear-gradient(94.76deg, #5e28b9 0%, #8968d8 100%) padding-box,
+          linear-gradient(
+              90.11deg,
+              #fff 0%,
+              rgba(255, 255, 255, 0) 89%,
+              #fff 100%
+            )
+            border-box;
       }
 
       .checkbox {
@@ -103,6 +124,7 @@
 
       .wrap .label a {
         color: #fff;
+        text-decoration: none;
         display: inline-block;
         cursor: pointer;
       }
@@ -117,19 +139,19 @@
       .wrap .not-allowed {
         cursor: not-allowed;
         color: white;
-        background: #6124c6;
+        background: #4819a3;
       }
 
       .wrap .not-allowed:hover {
-        background: #6124c6;
+        background: #4819a3;
       }
 
-      @media (max-width: 768px) {
+      @media (max-width: 840px) {
         .wrap {
           padding: 0 32px;
           box-sizing: border-box;
-          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/gauss_h5.jpg)
-            no-repeat left bottom / cover;
+          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/gauss_h5.png)
+            no-repeat center top / cover;
         }
         .wrap .box {
           margin-top: 6vh;
@@ -139,6 +161,22 @@
           font-size: 14px;
           color: #fff;
           margin-top: 12px;
+          display: block;
+          text-align: center;
+        }
+
+        .wrap .checkbox {
+          margin: 0 8px 0 0;
+          vertical-align: middle;
+        }
+
+        .wrap .label .info {
+          display: inline;
+          padding-left: 0;
+        }
+
+        .wrap .label .info p {
+          display: inline;
         }
       }
     </style>

@@ -22,7 +22,7 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/mindspore_pc.jpg)
+        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/mindspore_pc.png)
           no-repeat center/cover;
         padding: 0 80px;
       }
@@ -35,20 +35,30 @@
       }
 
       .wrap .button {
-        padding: 12px 32px;
+        width: 282px;
+        height: 40px;
+        padding: 0;
         font-size: 16px;
         line-height: 24px;
-        border: 0 none;
-        background: #5c87ff;
-        border-radius: 26px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid transparent;
+        border-radius: 45px;
         text-align: center;
         color: #fff;
         font-weight: bold;
         cursor: pointer;
+        backdrop-filter: blur(26px);
+        background:
+          linear-gradient(129.87deg, #38cdff 0%, #698ffd 100%) padding-box,
+          linear-gradient(144.3deg, #ddecff96 0%, #a9c7ec7a 100%) border-box;
       }
 
       .wrap .button:hover {
-        background: #85a7ff;
+        background:
+          linear-gradient(129.87deg, #32b8e5 0%, #5e80e3 100%) padding-box,
+          linear-gradient(144.3deg, #ddecff96 0%, #a9c7ec7a 100%) border-box;
       }
 
       .checkbox {
@@ -103,6 +113,7 @@
 
       .wrap .label a {
         color: #fff;
+        text-decoration: none;
         display: inline-block;
         cursor: pointer;
       }
@@ -117,28 +128,44 @@
       .wrap .not-allowed {
         cursor: not-allowed;
         color: white;
-        background: #adc6ff;
+        background: #003e8c;
       }
 
       .wrap .not-allowed:hover {
-        background: #adc6ff;
+        background: #003e8c;
       }
 
-      @media (max-width: 768px) {
+      @media (max-width: 840px) {
         .wrap {
           padding: 0 32px;
           box-sizing: border-box;
-          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/mindspore_h5.jpg)
-            no-repeat left bottom / cover;
+          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/mindspore_h5.png)
+            no-repeat center top / cover;
         }
         .wrap .box {
-          margin-top: 6vh;
+          margin-top: 25vh;
         }
 
         .wrap .label {
           font-size: 14px;
           color: #fff;
           margin-top: 12px;
+          display: block;
+          text-align: center;
+        }
+
+        .wrap .checkbox {
+          margin: 0 8px 0 0;
+          vertical-align: middle;
+        }
+
+        .wrap .label .info {
+          display: inline;
+          padding-left: 0;
+        }
+
+        .wrap .label .info p {
+          display: inline;
         }
       }
     </style>

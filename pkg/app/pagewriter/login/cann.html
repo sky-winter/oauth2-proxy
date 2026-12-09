@@ -30,34 +30,42 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/cann_pc.jpg)
+        background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/cann_pc.png)
           no-repeat center/cover;
         padding: 0 80px;
       }
 
       .wrap .box {
-        margin-top: 30vh;
+        margin-top: 38vh;
         display: flex;
         align-items: center;
         flex-direction: column;
       }
 
       .wrap .button {
-        padding: 12px 32px;
+        width: 282px;
+        height: 40px;
+        padding: 0;
         font-size: 16px;
         line-height: 24px;
-        border: 0 none;
-        background: #aa001e;
-        border-radius: 26px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 0.5px solid transparent;
+        border-radius: 100px;
         text-align: center;
         color: #fff;
         font-weight: bold;
         cursor: pointer;
+        background:
+          linear-gradient(94.12deg, #ff7282 0%, #ee264e 100%) padding-box,
+          linear-gradient(91.21deg, #ff9da8 0%, #f48295 87%, #df3b59 100%)
+            border-box;
       }
 
       .wrap .label {
         font-size: 14px;
-        color: #fff;
+        color: #000;
         margin-top: 30px;
         display: flex;
         text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
@@ -81,7 +89,7 @@
       }
 
       .checkbox:checked {
-        background-color: #aa001e;
+        background-color: #ee1742;
         border: none;
       }
 
@@ -98,7 +106,8 @@
       }
 
       .wrap .label a {
-        color: #fff;
+        color: #000;
+        text-decoration: none;
         display: inline-block;
         cursor: pointer;
       }
@@ -110,7 +119,8 @@
       .wrap .not-allowed {
         cursor: not-allowed;
         color: white;
-        background: #d1d6db;
+        background: #ef8faf;
+        box-shadow: none;
       }
 
       @media (hover: hover) {
@@ -124,21 +134,37 @@
           color: #e60012;
         }
       }
-      @media (max-width: 600px) {
+      @media (max-width: 840px) {
         .wrap {
           padding: 0 12px;
           box-sizing: border-box;
-          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/cann_h5.jpg)
-            no-repeat left bottom / cover;
+          background: url(https://infrastructure-website.obs.cn-north-4.myhuaweicloud.com/summary/img/cann_h5.png)
+            no-repeat center top / cover;
         }
         .wrap .box {
-          margin-top: 6vh;
+          margin-top: 25vh;
         }
 
         .wrap .label {
           font-size: 14px;
-          color: #fff;
+          color: #000;
           margin-top: 12px;
+          display: block;
+          text-align: center;
+        }
+
+        .wrap .checkbox {
+          margin: 0 8px 0 0;
+          vertical-align: middle;
+        }
+
+        .wrap .label .info {
+          display: inline;
+          padding-left: 0;
+        }
+
+        .wrap .label .info p {
+          display: inline;
         }
       }
     </style>
