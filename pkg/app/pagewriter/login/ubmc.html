@@ -1,6 +1,6 @@
 {{define "sign_in.html"}}
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="{{if Contains .Redirect "/en"}}en{{else}}zh-CN{{end}}">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -12,8 +12,19 @@
     />
     <title>openUBMC Summary 2026</title>
     <meta property="og:type" content="website" />
+    {{if Contains .Redirect "/en"}}
+    <meta property="og:title" content="openUBMC 2026 Annual Report" />
+    <meta
+      property="og:description"
+      content="Your 2026 openUBMC Annual Report — code, PRs, and every contribution, remembered by this year."
+    />
+    {{else}}
     <meta property="og:title" content="openUBMC 2026 年度报告" />
-    <meta property="og:description" content="你的 2026 年 openUBMC 开源年度报告——代码、PR 与每一次贡献，都被这一年记得。" />
+    <meta
+      property="og:description"
+      content="你的 2026 年 openUBMC 开源年度报告——代码、PR 与每一次贡献，都被这一年记得。"
+    />
+    {{end}}
     <meta property="og:image" content="https://summary.openubmc.cn/og-image.jpg?v=2" />
     <style>
       * {

@@ -29,8 +29,9 @@ var defaultSignInTemplate string
 // is not provided.
 func loadTemplates(customDir string, signInTpl ...string) (*template.Template, error) {
 	t := template.New("").Funcs(template.FuncMap{
-		"ToUpper": strings.ToUpper,
-		"ToLower": strings.ToLower,
+		"ToUpper":  strings.ToUpper,
+		"ToLower":  strings.ToLower,
+		"Contains": strings.Contains,
 	})
 
 	// reset the sign in tpl name
