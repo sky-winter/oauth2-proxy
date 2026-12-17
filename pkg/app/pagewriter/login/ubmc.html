@@ -51,7 +51,7 @@
       }
 
       .wrap .box {
-        margin-top: 38vh;
+        margin-top: 40vh;
         display: flex;
         align-items: center;
         flex-direction: column;
@@ -142,6 +142,10 @@
         background: #063770;
       }
 
+      .wrap button {
+        margin-top: 32px;
+      }
+
       @media (hover: hover) {
         .checkbox:checked:hover {
           background: #4596f4;
@@ -168,13 +172,21 @@
           font-size: 14px;
           color: #fff;
           margin-top: 12px;
-          display: block;
-          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          display: flex;
+          width: fit-content;
+          max-width: min(282px, calc(100% - 48px));
+          text-align: left;
         }
 
         .wrap .checkbox {
-          margin: 0 8px 0 0;
-          vertical-align: middle;
+          margin: 3px 8px 0 0;
+          flex-shrink: 0;
+        }
+
+        .wrap button {
+          margin-top: 0;
         }
 
         .wrap .label .info {
@@ -201,19 +213,11 @@
         <div class="label">
           <input class="checkbox" type="checkbox" />
           <div class="info">
-            <p class="lang-zh">
+            <p>
               我已阅读并同意<a href="/agreement_zh.html" target="_blank"
                 >《用户授权协议》</a
               >和社区<a href="https://www.openubmc.cn/privacy" target="_blank"
                 >《隐私声明》</a
-              >
-            </p>
-            <p class="lang-en">
-              I have read and agree to the
-              <a href="/agreement_en.html" target="_blank">User Agreement</a>
-              and the
-              <a href="https://www.openubmc.cn/en/privacy" target="_blank"
-                >Privacy Statement</a
               >
             </p>
           </div>
@@ -254,17 +258,6 @@
           }
         })();
       }
-
-      // 根据中英文显示文案
-      let lang = 'zh-CN';
-      if (window.location.pathname.includes('en')) {
-        document.querySelector('.lang-zh').remove();
-        lang = 'en';
-      } else {
-        document.querySelector('.lang-en').remove();
-        lang = 'zh-CN';
-      }
-      document.documentElement.setAttribute('lang', lang);
     </script>
   </body>
 </html>

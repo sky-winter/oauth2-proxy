@@ -162,13 +162,17 @@
           font-size: 14px;
           color: #fff;
           margin-top: 12px;
-          display: block;
-          text-align: center;
+          margin-left: auto;
+          margin-right: auto;
+          display: flex;
+          width: fit-content;
+          max-width: min(282px, calc(100% - 48px));
+          text-align: left;
         }
 
         .wrap .checkbox {
-          margin: 0 8px 0 0;
-          vertical-align: middle;
+          margin: 3px 8px 0 0;
+          flex-shrink: 0;
         }
 
         .wrap .label .info {
