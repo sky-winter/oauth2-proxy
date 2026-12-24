@@ -7,6 +7,7 @@ import (
 	"net/url"
 	"path"
 	"strconv"
+	"strings"
 	"time"
 
 	"github.com/oauth2-proxy/oauth2-proxy/v7/pkg/apis/sessions"
@@ -74,6 +75,20 @@ func NewGitcodeProvider(p *ProviderData) *GitcodeProvider {
 		scope:       gitcodeDefaultScope,
 	})
 	return &GitcodeProvider{ProviderData: p}
+}
+
+// GetLoginURL overrides the default implementation to append lang=en to the
+// authorize URL when the login is initiated from the English site, so that
+// GitCode renders its login page in English. The state carries the original
+// redirect path ("<nonce>:<redirect>", e.g. "<nonce>:/en/2026").
+func (p *GitcodeProvider) GetLoginURL(redirectURI, state, nonce string) string {
+	loginURL := makeLoginURL(p.ProviderData, redirectURI, state, nil)
+	if strings.Contains(state, ":/en") {
+		params := loginURL.Query()
+		params.Set("lang", "en")
+		loginURL.RawQuery = params.Encode()
+	}
+	return loginURL.String()
 }
 
 // GetEmailAddress returns the Account email address

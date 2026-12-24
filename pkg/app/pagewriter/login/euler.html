@@ -185,6 +185,20 @@
           flex-shrink: 0;
         }
 
+        html[lang="en"] .wrap .label {
+          display: block;
+          text-align: center;
+        }
+
+        html[lang="en"] .wrap .checkbox {
+          margin: 0 8px 0 0;
+          vertical-align: middle;
+        }
+
+        html[lang="en"] .wrap .label a {
+          display: inline;
+        }
+
         .wrap .label .info {
           display: inline;
           padding-left: 0;
@@ -192,6 +206,13 @@
 
         .wrap .label .info p {
           display: inline;
+        }
+      }
+
+      @media (max-width: 600px) {
+        html[lang="en"] .wrap .label {
+          width: 282px;
+          box-sizing: border-box;
         }
       }
     </style>
